@@ -1,0 +1,20 @@
+{
+  "name": "प्रहरी मेस समरी - BSF",
+  "short_name": "प्रहरी मेस",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e3a8a",
+  "icons": [
+    {
+      "src": "/BSF_Logo%20(1).png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/BSF_Logo%20(1).png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
